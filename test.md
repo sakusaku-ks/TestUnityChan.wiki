@@ -1,3 +1,3 @@
 - memo test
 
-![Image](Wiki/Images/testImage1.png)
+![Image](https://github.com/sakusaku-ks/TestUnityChan/wiki/images/test.png)
