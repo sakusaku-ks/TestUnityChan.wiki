@@ -1,3 +1,3 @@
 - memo test
 
-![Image](wiki/Images/testImage1.png)
+![Image](Wiki/Images/testImage1.png)
